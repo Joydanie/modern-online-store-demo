@@ -13,7 +13,9 @@ A complete demo of a modern, clean, professional online store — built as a por
 
 ## Live demo
 
-Coming soon — the live demo link will be added here.
+[joydanie.github.io/modern-online-store-demo](https://joydanie.github.io/modern-online-store-demo/)
+
+(If the link doesn't open yet, enable Pages in the repo: Settings → Pages → Branch: main → Save.)
 
 ## Tech
 
